@@ -2,7 +2,7 @@
 
 Trabalho de Conclusão de Curso em Administração (UECE, 2026), que investiga quais fatores estão associados ao valor de mercado dos jogadores do Campeonato Brasileiro Série A nas temporadas de 2023 e 2024.
 
-**Autor:** Rodrigo Walisson de Oliveira Santos · **Orientador:** Prof. Caio Victor de Paula
+**Autor:** Rodrigo Walisson de Oliveira Santos ·
 
 ## Contexto
 
