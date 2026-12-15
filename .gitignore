@@ -1,0 +1,13 @@
+# Ambiente virtual
+.venv/
+
+# Configurações locais do editor
+.vscode/
+
+# Arquivos temporários do Python e do Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Dados brutos (não redistribuir: termos de uso do Transfermarkt)
+data/*.xlsx
+data/*.csv

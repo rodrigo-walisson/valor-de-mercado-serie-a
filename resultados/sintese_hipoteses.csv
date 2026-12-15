@@ -1,0 +1,4 @@
+﻿Hipótese,Resultado,Evidência
+H1 - Capital organizacional,Confirmada,"ln(valor do clube) = 0.641, p = 0.000"
+H2 - Capital humano,Confirmada parcialmente,idade p = 0.014; gols p = 0.000; roubadas p = 0.001; assistências p = 0.125
+H3 - Condição de SAF,Não confirmada,"SAF = -0.021, p = 0.616; no ataque = -0.156, p = 0.048"
